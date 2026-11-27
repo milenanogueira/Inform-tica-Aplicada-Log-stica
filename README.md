@@ -187,12 +187,7 @@ O objetivo foi identificar a distribuição dos investimentos entre os municípi
 
 **Ferramenta utilizada:** Microsoft Power BI.
 
-### 📸 Resultados da prova
 
-**Regressão Linear – Idade ao Casar**
-
-
-**Dashboard – Investimentos Captados**
 
 
 ---
