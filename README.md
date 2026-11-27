@@ -46,8 +46,8 @@ O trabalho teve como objetivo estruturar as informações das empresas cadastrad
 **Ferramentas utilizadas:** Microsoft Excel e Power BI.
 
 ### 📸 Resultado da atividade
+<img width="1457" height="806" alt="image" src="https://github.com/user-attachments/assets/963facd4-5253-4267-bf8c-e5936e4e2391" />
 
-![Dashboard de Transporte Multimodal](Atividade%201%20-%20Multimodal/Power%20BI/dashboard.png)
 
 ---
 
@@ -67,8 +67,8 @@ Por meio da utilização do Power BI, foram organizadas e analisadas informaçõ
 **Ferramenta utilizada:** Microsoft Power BI.
 
 ### 📸 Resultado da atividade
+<img width="1435" height="813" alt="image" src="https://github.com/user-attachments/assets/f9089598-77f2-4be0-bab2-bd5dd0605170" />
 
-![Dashboard de Emissão de CNH](Atividade%202%20-%20Emissao%20CNH/Power%20BI/dashboard.png)
 
 ---
 
@@ -88,8 +88,8 @@ O principal objetivo foi representar visualmente a distribuição dos condutores
 **Ferramenta utilizada:** Microsoft Power BI.
 
 ### 📸 Resultado da atividade
+<img width="1446" height="795" alt="image" src="https://github.com/user-attachments/assets/09d4f160-bc9d-46d4-a739-7ad20d26f663" />
 
-![Dashboard de CNH com Figuras](Atividade%203%20-%20Atividade%20com%20Figura/Power%20BI/dashboard.png)
 
 ---
 
@@ -118,8 +118,8 @@ A análise foi realizada no Microsoft Excel e no Python, utilizando o Google Col
 **Ferramentas utilizadas:** Microsoft Excel, Python e Google Colab.
 
 ### 📸 Resultado da atividade
+<img width="1110" height="831" alt="image" src="https://github.com/user-attachments/assets/18389c90-3937-43ed-b658-f125938c34aa" />
 
-![Regressão Linear Ice Cream](Atividade%204%20-%20Ice%20Cream/Dados/regressao.png)
 
 ---
 
@@ -147,8 +147,8 @@ O objetivo foi verificar se existe uma relação positiva entre o tempo de estud
 **Ferramentas utilizadas:** Microsoft Excel, Python e Google Colab.
 
 ### 📸 Resultado da atividade
+<img width="1302" height="379" alt="image" src="https://github.com/user-attachments/assets/aa5be728-af69-4d6a-97ab-a4ac1353bf82" />
 
-![Regressão Linear Horas de Estudo e Nota](Atividade%205%20-%20Regressao%20Linear/Dados/regressao.png)
 
 ---
 
@@ -191,11 +191,9 @@ O objetivo foi identificar a distribuição dos investimentos entre os municípi
 
 **Regressão Linear – Idade ao Casar**
 
-![Regressão Idade ao Casar](Atividade%206%20-%20Prova/Dados/regressao-idade-casar.png)
 
 **Dashboard – Investimentos Captados**
 
-![Dashboard de Investimentos](Atividade%206%20-%20Prova/Power%20BI/dashboard-investimentos.png)
 
 ---
 
